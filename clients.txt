@@ -1,0 +1,6 @@
+         1             mohamed           1909
+         2               nader              0
+         3               sameh              0
+         4              kareem           9340
+         5             ghoneem           -345
+         6               magdy          -4523
